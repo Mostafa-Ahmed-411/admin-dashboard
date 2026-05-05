@@ -1,0 +1,12 @@
+default export
+export default Contacts;
+import Contacts  from "../pages/Contacts/Contacts";
+# ---------------------------------------------------------------------------- #
+
+name export
+export const rows=[] 
+export const cols=[]  
+or
+export {rows , cols}
+
+import {cols , row}  from "../pages/Contacts/Contacts";
