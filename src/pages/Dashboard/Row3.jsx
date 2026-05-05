@@ -5,7 +5,7 @@ import { PieChart } from "@mui/x-charts/PieChart";
 import { useDrawingArea } from "@mui/x-charts/hooks";
 import { styled } from "@mui/material/styles";
 import { BarChart } from "@mui/x-charts/BarChart";
-import Geography from "../geography/Geography";
+import Geography from "../Geography/Geography";
 
 export const dataset = [
   {
